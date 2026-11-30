@@ -471,3 +471,15 @@ if(cfT && cfF){
     });
   }
 })();
+
+/* spotlight on bento tiles */
+(function(){
+  if(!matchMedia("(pointer:fine)").matches||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  let raf=0,ev=null;
+  document.addEventListener("pointermove",e=>{
+    const t=e.target.closest&&e.target.closest(".bt");if(!t)return;
+    ev={t,x:e.clientX,y:e.clientY};
+    if(!raf)raf=requestAnimationFrame(()=>{raf=0;const r=ev.t.getBoundingClientRect();
+      ev.t.style.setProperty("--mx",(ev.x-r.left)+"px");ev.t.style.setProperty("--my",(ev.y-r.top)+"px");});
+  },{passive:true});
+})();
