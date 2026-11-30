@@ -1109,3 +1109,29 @@ html[data-track="amazon"] .bt::after{background:radial-gradient(260px circle at 
  .scroll-nav{bottom:84px!important}
 }
 @media(prefers-reduced-motion:reduce){.cube,.bv i{animation:none}html::after{display:none}}
+
+/* ===== Dark mode (green track): green + white combination ===== */
+html:not([data-theme="light"]):not([data-track="amazon"]){
+  --text:#ffffff;
+  --muted:#c4d3cb;
+  --line:#2f6354;
+  --jade-light:#ffffff;
+  --grid-dot:rgba(255,255,255,.05);
+}
+html:not([data-theme="light"]):not([data-track="amazon"]) :is(.hero h1 .dim,h2 .dim,.sec-head h1 .dim,.final h1 .dim,.meet-copy h1 .dim){color:#fff}
+html:not([data-theme="light"]):not([data-track="amazon"]) :is(h1,h2,h3,h4){color:#fff}
+html:not([data-theme="light"]):not([data-track="amazon"]) :is(.hero h1 .glow,h2 .glow,.sec-head h1 .glow,.final h1 .glow){
+  background:linear-gradient(100deg,#3ddc97 0%,#7defb9 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+html:not([data-theme="light"]):not([data-track="amazon"]) .btn-ghost{background:#fff;color:#06231f;border-color:#fff}
+html:not([data-theme="light"]):not([data-track="amazon"]) .btn-ghost:hover{background:#e7f6ee;border-color:#3ddc97;color:#06231f}
+html:not([data-theme="light"]):not([data-track="amazon"]) .bt,
+html:not([data-theme="light"]):not([data-track="amazon"]) .offer,
+html:not([data-theme="light"]):not([data-track="amazon"]) .svc,
+html:not([data-theme="light"]):not([data-track="amazon"]) .explore-card{border-color:rgba(255,255,255,.16)}
+html:not([data-theme="light"]):not([data-track="amazon"]) .bt:hover{border-color:#fff}
+html:not([data-theme="light"]):not([data-track="amazon"]) .bt-tag{color:#3ddc97}
+html:not([data-theme="light"]):not([data-track="amazon"]) .cube s{border-color:#fff;background:rgba(255,255,255,.06)}
+html:not([data-theme="light"]):not([data-track="amazon"]) .ph{border-color:#fff}
+html:not([data-theme="light"]):not([data-track="amazon"]) .bv i[style*="--h"]{background:linear-gradient(180deg,#fff,rgba(61,220,151,.35))}
+html:not([data-theme="light"]):not([data-track="amazon"]) .nav a:hover,
+html:not([data-theme="light"]):not([data-track="amazon"]) nav a{color:#e9f3ee}
