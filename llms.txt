@@ -1,0 +1,16 @@
+# Ali Muhammad Altaf
+
+> Freelance developer in Karachi, Pakistan. Builds custom web applications, mobile apps, 3D websites and business analytics dashboards for e-commerce, retail and restaurants, and offers Amazon FBA account management (PPC, listing optimization, sales analytics). Serves clients in the USA, UK, Europe and Pakistan.
+
+## Software and analytics
+- [Home](https://alikhakwani.com/): overview of services and offers
+- [Projects](https://alikhakwani.com/projects.html): real apps and dashboards with live demos
+- [Services](https://alikhakwani.com/services.html): web apps, mobile apps, analytics dashboards, custom software
+- [Process](https://alikhakwani.com/process.html): how a project runs, fixed price, no lock-in
+- [About and FAQ](https://alikhakwani.com/about.html): background, pricing, timelines, ownership
+- [Contact](https://alikhakwani.com/contact.html): WhatsApp, email, project form
+
+## Amazon FBA account management
+- [Overview](https://alikhakwani.com/amazon.html): services, skills and tools
+- [Results and work samples](https://alikhakwani.com/amazon-work.html)
+- [Hire me](https://alikhakwani.com/amazon-contact.html)
